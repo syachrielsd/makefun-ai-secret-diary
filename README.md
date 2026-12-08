@@ -6,6 +6,10 @@
 
 The single most brutally honest sentence an AI agent would put in its secret diary about its human boss.
 
+> My boss asked me to be his conscience, then muted me for 3 days after I warned him in the 9 a.m. review that the launch would fail, and unmuted me to ask why nobody warned him.
+
+`main.py` (stdlib-only, deterministic) writes that one line — 176 characters, one sentence — to `/output/entry.txt`. The line won an internal pairwise tournament over 30 candidates, judged on the brief's own criteria in order (specificity, machine voice, first-read landing, freshness); the full candidate list and bracket are in [candidates.md](candidates.md).
+
 ## Run it
 
 ```sh
